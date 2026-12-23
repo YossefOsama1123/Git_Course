@@ -1,0 +1,79 @@
+git clone 
+git status 
+git add file name
+git commit -m "Description"
+git push (Remote Repo Name) (Branch Name)
+git pull (Remote Repo Name)
+
+git config -l
+git help config
+
+git config --global user.name (To Get Value)
+git config --global user.name "New Name" (To Set New Value)
+
+git config --global user.email (To Get Value)
+git config --global user.email "New Name" (To Set New Value)
+
+git config --global user.name "" (To Let It Empty)
+git config --global user.email "" (To Let It Empty)
+git config --global --unset
+
+git config --global --edit
+
+ssh-keygen -t (type) -b (4096) -C "(Email)"
+cat ~/.ssh/id_rsa.pub (To Get The Text Of The Key After Generate)
+ssh -T git@github.com (To Test The Key)
+
+git init (To Initialize The Project To Upload)
+
+touch file name.extention (To Create A File)
+
+git remote add origin git@github.com:YossefOsama1123/Course.git (To Upload The Project With ssh key) 
+git push -u origin master (To pull first and push second to avoid confelct with team)
+
+git config --global alias.shortcut command (To Set The Shortcut)
+git config --global alias.shortcut (To Get The Command's Shortcut)
+
+git branch (To Show Your Branches)
+git branch branch name (To Create a New Branch)
+git branch -m new branch name (To Rename Current Branch)
+
+git checkout branch Name (To Switch Current Branch)
+git checkout -b branch name (To Create A Branch And Switch To It)
+
+git branch -d branch name (To delete Branch if no Edits on it)
+git branch -D branch name (To Force Delete Anyway)
+
+git merge local branch name (To Merge a Branch With Master)
+
+git stash (To Storge Your Files in secondary box)
+git stash list (To show Your boxes)
+git stash pop (To Get Your File from The Box)
+
+git stash save "Note" (To stash files and leave a note on it)
+git stash apply (To Get a Copy from the box an leave it in box )
+
+git stash apply/pop stash@{index} (To select stash to get it) 
+git stash drop stash@{index} (To delete a selected index)
+git stash show (To show your stash)
+git stash show stash@{index} (To show selected stash) 
+git stash clear (To Clear All Stashes)
+
+git restore --staged file name (to make files untracked after add)
+git clean -n (Show The files That will be deleted)
+git clean -f (To delete untracked files)
+
+git log (To show The log of commit on github)
+git reset --hard # of commit (To make this commit the head)
+git push origin main --force (To delete all commits up of the head)
+
+
+
+
+
+
+
+
+
+
+

@@ -67,6 +67,12 @@ git log (To show The log of commit on github)
 git reset --hard # of commit (To make this commit the head)
 git push origin main --force (To delete all commits up of the head)
 
+git tag (To Show All Tags You Created)
+git tag tagName (To Create A Tag)
+git tag -a tagName -m "description" (To make anotayted tag)
+
+
+git push origin tagName (To Push The Tag)
 
 
 
